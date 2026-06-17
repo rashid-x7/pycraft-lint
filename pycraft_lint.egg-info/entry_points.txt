@@ -1,0 +1,2 @@
+[console_scripts]
+pycraft-lint = pycraft_lint.cli:main
